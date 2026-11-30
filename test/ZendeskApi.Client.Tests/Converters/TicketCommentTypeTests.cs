@@ -7,6 +7,7 @@ namespace ZendeskApi.Client.Tests.Converters
     public class TicketCommentTypeTests
     {
         [Theory]
+        [InlineData("Unknown")]
         [InlineData("Comment")]
         [InlineData("VoiceComment")]
         [InlineData("TpeVoiceComment")]
